@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(0, 0, 0);
+
+}
+h1{
+    color: #4b4b4b;
+}
+h10{
+    color: #cf9e9e;
+}
+h100{
+    color: #586db3;
+}
+p{
+    color: #216945;
+}
+img{
+    width: 250px;
+    border-radius: 25%;
+}
